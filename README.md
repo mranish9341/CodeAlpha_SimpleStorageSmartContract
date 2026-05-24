@@ -9,8 +9,12 @@ Store integer value
 Increment function
 Decrement function
 Read stored value
+
 Technology:
 
 Solidity
+
 Remix IDE
+
+
 Author: Mr Kundan Kumar Vishwakarma
